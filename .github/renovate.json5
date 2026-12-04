@@ -104,6 +104,13 @@
       "minimumReleaseAge": null,
     },
     {
+      "description": "Shared reusable workflows are released as pre-release tags (v0.0.1aN), so update to them and don't wait a week",
+      "matchPackageNames": ["reservoir-data/actions"],
+      "ignoreUnstable": false,
+      "respectLatest": false,
+      "minimumReleaseAge": null,
+    },
+    {
       "description": "Disable minimum release age checks for lock file maintenance",
       "matchUpdateTypes": ["lockFileMaintenance"],
       "minimumReleaseAge": null
